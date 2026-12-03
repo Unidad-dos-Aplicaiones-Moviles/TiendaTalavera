@@ -1,88 +1,174 @@
-Tienda Talavera
+# Talavera Dolores: tienda móvil completa
 
-![Talavera1](img/Talavera1.png)
-![Talavera2](img/Talavera2.png)
-![Talavera3](img/Talavera3.png)
-![Talavera4](img/Talavera4.png)
-![Talavera5](img/Talavera5.png)
-![Talavera6](img/Talavera6.png)
-![Talavera7](img/Talavera7.png)
-![Talavera8](img/Talavera8.png)
-![Talavera9](img/Talavera9.png)
-![Talavera10](img/Talavera10.png)
-![Talavera11](img/Talavera11.png)
-![Talavera12](img/Talavera12.png)
-![Talavera13](img/Talavera13.png)
-![Talavera14](img/Talavera14.png)
-![Talavera15](img/Talavera15.png)
-![Talavera16](img/Talavera16.png)
-![Talavera17](img/Talavera17.png)
-![Talavera18](img/Talavera18.png)
-![Talavera19](img/Talavera19.png)
-![Talavera20](img/Talavera20.png)
-![Talavera21](img/Talavera21.png)
-![Talavera22](img/Talavera22.png)
-![Talavera23](img/Talavera23.png)
-![Talavera24](img/Talavera24.png)
-![Talavera25](img/Talavera25.png)
-![Talavera26](img/Talavera26.png)
-![Talavera27](img/Talavera27.png)
-![Talavera28](img/Talavera28.png)
-![Talavera29](img/Talavera29.png)
-![Talavera30](img/Talavera30.png)
-![Talavera31](img/Talavera31.png)
-![Talavera32](img/Talavera32.png)
-![Talavera33](img/Talavera33.png)
-![Talavera34](img/Talavera34.png)
-![Talavera35](img/Talavera35.png)
-![Talavera36](img/Talavera36.png)
-![Talavera37](img/Talavera37.png)
-![Talavera38](img/Talavera38.png)
-![Talavera39](img/Talavera39.png)
-![Talavera40](img/Talavera40.png)
-![Talavera41](img/Talavera41.png)
-![Talavera42](img/Talavera42.png)
-![Talavera43](img/Talavera43.png)
-![Talavera44](img/Talavera44.png)
-![Talavera45](img/Talavera45.png)
-![Talavera46](img/Talavera46.png)
-![Talavera47](img/Talavera47.png)
-![Talavera48](img/Talavera48.png)
-![Talavera49](img/Talavera49.png)
-![Talavera50](img/Talavera50.png)
-![Talavera51](img/Talavera51.png)
-![Talavera52](img/Talavera52.png)
-![Talavera53](img/Talavera53.png)
-![Talavera54](img/Talavera54.png)
-![Talavera55](img/Talavera55.png)
-![Talavera56](img/Talavera56.png)
-![Talavera57](img/Talavera57.png)
-![Talavera58](img/Talavera58.png)
-![Talavera59](img/Talavera59.png)
-![Talavera60](img/Talavera60.png)
-![Talavera61](img/Talavera61.png)
-![Talavera62](img/Talavera62.png)
-![Talavera63](img/Talavera63.png)
-![Talavera64](img/Talavera64.png)
-![Talavera65](img/Talavera65.png)
-![Talavera66](img/Talavera66.png)
-![Talavera67](img/Talavera67.png)
-![Talavera68](img/Talavera68.png)
-![Talavera69](img/Talavera69.png)
-![Talavera70](img/Talavera70.png)
-![Talavera71](img/Talavera71.png)
-![Talavera72](img/Talavera72.png)
-![Talavera73](img/Talavera73.png)
-![Talavera74](img/Talavera74.png)
-![Talavera75](img/Talavera75.png)
-![Talavera76](img/Talavera76.png)
-![Talavera77](img/Talavera77.png)
-![Talavera78](img/Talavera78.png)
-![Talavera79](img/Talavera79.png)
-![Talavera80](img/Talavera80.png)
-![Talavera81](img/Talavera81.png)
-![Talavera82](img/Talavera82.png)
-![Talavera83](img/Talavera83.png)
-![Talavera84](img/Talavera84.png)
-![Talavera85](img/Talavera85.png)
-![Talavera86](img/Talavera86.png)
+**Catálogo · Carrito · Pagos · Perfil de usuario · "Ver en tu espacio" con realidad aumentada**
+
+Desarrollo Móvil Integral · UTNG — Prof. Anastacio Rodríguez García
+
+![Flutter](https://img.shields.io/badge/Flutter-Dart-02569B?logo=flutter) ![Pruebas](https://img.shields.io/badge/pruebas-52-brightgreen) ![TDD](https://img.shields.io/badge/metodolog%C3%ADa-TDD-blueviolet)
+
+## 📘 Manual paso a paso
+
+Todas las instrucciones están en **[Manual_TiendaTalavera.pdf](./Manual_TiendaTalavera.pdf)** (86 páginas).
+
+
+##  Pruebas
+
+| Archivo | Pruebas |
+|---|---:|
+| `test/dominio_test.dart` | 24 |
+| `test/estado_test.dart` | 4 |
+| `test/pantallas_test.dart` | 2 |
+| `test/servicios_test.dart` | 22 |
+| **Total** | **52** |
+
+## 📸 Capturas de las pruebas (ciclo rojo → verde)
+
+🔴 **Rojo**: se escribe la prueba y falla. 🟢 **Verde**: se escribe el mínimo código y pasa.
+
+### Inicio
+
+**🔴 Rojo** — `test/dominio_test.dart`
+
+![🔴 Rojo test/dominio_test.dart](./img/01_rojo_dominio_test.png)
+
+**🟢 Verde** — `lib/dominio/producto.dart`
+
+![🟢 Verde lib/dominio/producto.dart](./img/02_verde_producto.png)
+
+**🟢 Verde** — `lib/dominio/excepciones.dart`
+
+![🟢 Verde lib/dominio/excepciones.dart](./img/03_verde_excepciones.png)
+
+**🔴 Rojo** — `lib/dominio/carrito.dart`
+
+![🔴 Rojo lib/dominio/carrito.dart](./img/04_rojo_carrito.png)
+
+**🔴 Rojo** — `lib/dominio/carrito.dart`
+
+![🔴 Rojo lib/dominio/carrito.dart](./img/05_rojo_carrito.png)
+
+**🔴 Rojo** — `lib/dominio/validadores.dart`
+
+![🔴 Rojo lib/dominio/validadores.dart](./img/06_rojo_validadores.png)
+
+**🔴 Rojo** — `lib/dominio/direccion.dart`
+
+![🔴 Rojo lib/dominio/direccion.dart](./img/07_rojo_direccion.png)
+
+**🔴 Rojo** — `lib/dominio/usuario.dart`
+
+![🔴 Rojo lib/dominio/usuario.dart](./img/08_rojo_usuario.png)
+
+**🔴 Rojo** — `lib/dominio/orden.dart`
+
+![🔴 Rojo lib/dominio/orden.dart](./img/09_rojo_orden.png)
+
+**🔴 Rojo** — `lib/dominio/tarjeta.dart`
+
+![🔴 Rojo lib/dominio/tarjeta.dart](./img/10_rojo_tarjeta.png)
+
+**🔴 Rojo** — `lib/dominio/tarjeta.dart`
+
+![🔴 Rojo lib/dominio/tarjeta.dart](./img/11_rojo_tarjeta.png)
+
+**🔴 Rojo** — `lib/dominio/contratos.dart`
+
+![🔴 Rojo lib/dominio/contratos.dart](./img/12_rojo_contratos.png)
+
+**🔴 Rojo** — `test/servicios_test.dart`
+
+![🔴 Rojo test/servicios_test.dart](./img/13_rojo_servicios_test.png)
+
+**🔴 Rojo** — `lib/datos/pasarela_simulada.dart`
+
+![🔴 Rojo lib/datos/pasarela_simulada.dart](./img/14_rojo_pasarela_simulada.png)
+
+### 3. Cobrar (pasarela, con clave de idempotencia).
+
+**📷** — `lib/dominio/servicio_checkout.dart`
+
+![📷 lib/dominio/servicio_checkout.dart](./img/15_captura_servicio_checkout.png)
+
+**📷** — `lib/dominio/servicio_checkout.dart`
+
+![📷 lib/dominio/servicio_checkout.dart](./img/16_captura_servicio_checkout.png)
+
+**📷** — `lib/dominio/servicio_checkout.dart`
+
+![📷 lib/dominio/servicio_checkout.dart](./img/17_captura_servicio_checkout.png)
+
+**📷** — `lib/dominio/bloqueo_intentos.dart`
+
+![📷 lib/dominio/bloqueo_intentos.dart](./img/18_captura_bloqueo_intentos.png)
+
+**📷** — `lib/datos/auth_simulada.dart`
+
+![📷 lib/datos/auth_simulada.dart](./img/19_captura_auth_simulada.png)
+
+**📷** — `lib/datos/auth_simulada.dart`
+
+![📷 lib/datos/auth_simulada.dart](./img/20_captura_auth_simulada.png)
+
+**📷** — `lib/datos/auth_simulada.dart`
+
+![📷 lib/datos/auth_simulada.dart](./img/21_captura_auth_simulada.png)
+
+**📷** — `lib/datos/auth_simulada.dart`
+
+![📷 lib/datos/auth_simulada.dart](./img/22_captura_auth_simulada.png)
+
+**📷** — `test/servicios_test.dart`
+
+![📷 test/servicios_test.dart](./img/23_captura_servicios_test.png)
+
+**📷** — `lib/estado/catalogo_vm.dart`
+
+![📷 lib/estado/catalogo_vm.dart](./img/24_captura_catalogo_vm.png)
+
+**📷** — `lib/estado/carrito_vm.dart`
+
+![📷 lib/estado/carrito_vm.dart](./img/25_captura_carrito_vm.png)
+
+**📷** — `lib/estado/sesion_vm.dart`
+
+![📷 lib/estado/sesion_vm.dart](./img/26_captura_sesion_vm.png)
+
+**📷** — `lib/estado/checkout_vm.dart`
+
+![📷 lib/estado/checkout_vm.dart](./img/27_captura_checkout_vm.png)
+
+**📷** — `lib/dependencias.dart`
+
+![📷 lib/dependencias.dart](./img/28_captura_dependencias.png)
+
+**📷** — `lib/dependencias.dart`
+
+![📷 lib/dependencias.dart](./img/29_captura_dependencias.png)
+
+**📷** — `lib/main.dart`
+
+![📷 lib/main.dart](./img/30_captura_main.png)
+
+**📷** — `lib/main.dart`
+
+![📷 lib/main.dart](./img/31_captura_main.png)
+
+**📷** — `test/pantallas_test.dart`
+
+![📷 test/pantallas_test.dart](./img/32_captura_pantallas_test.png)
+
+**📷** — `test/pantallas_test.dart`
+
+![📷 test/pantallas_test.dart](./img/33_captura_pantallas_test.png)
+
+**📷** — `test/pantallas_test.dart`
+
+![📷 test/pantallas_test.dart](./img/34_captura_pantallas_test.png)
+
+**📷** — `test/pantallas_test.dart`
+
+![📷 test/pantallas_test.dart](./img/35_captura_pantallas_test.png)
+
+**📷** — `test/pantallas_test.dart`
+
+![📷 test/pantallas_test.dart](./img/36_captura_pantallas_test.png)
